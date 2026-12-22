@@ -1,0 +1,8 @@
+{
+  "name": "Remix L805 Print Studio",
+  "description": "Mobile-first high-DPI photo print preparation studio with matte paper ink compensation, sharpening, passport grids, and 360/600 DPI export for Epson L805.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

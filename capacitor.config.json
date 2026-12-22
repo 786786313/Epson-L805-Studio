@@ -1,0 +1,8 @@
+{
+  "appId": "com.l805print.studio",
+  "appName": "L805 Print Studio",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

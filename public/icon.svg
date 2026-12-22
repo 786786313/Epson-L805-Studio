@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0F171A"/>
+  <!-- Outer paper sheet -->
+  <rect x="148" y="92" width="216" height="128" rx="16" fill="#F4F6F7"/>
+  <!-- Subtle photo preview lines on top paper -->
+  <rect x="176" y="122" width="160" height="14" rx="7" fill="#CBD5E1"/>
+  <rect x="176" y="152" width="112" height="12" rx="6" fill="#94A3B8"/>
+  <!-- Printer body -->
+  <rect x="88" y="196" width="336" height="148" rx="34" fill="#1E2930"/>
+  <rect x="88" y="196" width="336" height="148" rx="34" fill="none" stroke="#334149" stroke-width="6"/>
+  <!-- Accent Cyan/Teal indicator strip -->
+  <rect x="128" y="232" width="84" height="14" rx="7" fill="#14919B"/>
+  <!-- Subtle 6-color ink dots representing L805 6-ink system -->
+  <circle cx="316" cy="239" r="7" fill="#06B6D4"/>
+  <circle cx="338" cy="239" r="7" fill="#67E8F9"/>
+  <circle cx="360" cy="239" r="7" fill="#EC4899"/>
+  <circle cx="382" cy="239" r="7" fill="#F9A8D4"/>
+  <!-- Output slot -->
+  <rect x="132" y="288" width="248" height="24" rx="12" fill="#0A1012"/>
+  <!-- Printed photo emerging -->
+  <rect x="148" y="298" width="216" height="130" rx="14" fill="#FFFFFF"/>
+  <!-- Crisp mountain/sun graphic inside photo -->
+  <rect x="166" y="314" width="180" height="92" rx="6" fill="#0D6E6E"/>
+  <circle cx="298" cy="342" r="16" fill="#FDE68A"/>
+  <path d="M166 406 L224 348 L266 386 L296 362 L346 406 Z" fill="#083D3F"/>
+</svg>
